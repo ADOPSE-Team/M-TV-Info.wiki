@@ -1,5 +1,3 @@
-# Roles:
-
 ***
 
 ### Project Manager
@@ -13,3 +11,5 @@
 
 ### Software Dev - Back-End 
 * #### [Τζήκας Δημήτρης](https://github.com/DimitrisTzikas), [Λάμαΐ Κριστέλ](https://github.com/klamaj)
+
+***
