@@ -1,5 +1,7 @@
 # Roles:
 
+***
+
 ### Project Manager
 * #### [Καρανικόλας Γιώργος](https://github.com/SeijinD)
 
