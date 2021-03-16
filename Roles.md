@@ -1,13 +1,13 @@
 # Roles:
 
 ### Project Manager
-* #### Καρανικόλας Γιώργος
+* #### [Καρανικόλας Γιώργος](https://github.com/SeijinD)
 
 ### User Experience(UX) / Design / Testing
-* #### Τσιλίκας Ιωάννης
+* #### [Τσιλίκας Ιωάννης](https://github.com/Ioatsi)
 
 ### Software Dev - Front-End 
-* #### Κιντζονίδης Γιώργος
+* #### [Κιντζονίδης Γιώργος](https://github.com/kintzo)
 
 ### Software Dev - Back-End 
-* #### Τζήκας Δημήτρης, Λάμαΐ Κριστέλ
+* #### [Τζήκας Δημήτρης](https://github.com/DimitrisTzikas), [Λάμαΐ Κριστέλ](https://github.com/klamaj)
