@@ -1,1 +1,11 @@
-Organizational Tools
+***
+
+### Version Control:
+* Git + [Github](https://github.com/ADOPSE-Team/M-TV-Info)
+### Manage Tasks:
+* [Trello](https://trello.com/b/JisAgaUR/m-tv-info)
+### Messaging Application:
+* Discord
+
+
+***
