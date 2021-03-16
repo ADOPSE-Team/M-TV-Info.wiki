@@ -6,6 +6,9 @@
 * [Trello](https://trello.com/b/JisAgaUR/m-tv-info)
 ### Messaging Application:
 * Discord
-
+### Meeting Notes:
+* Google Doc
+### Components / Product Backlog / Conceptual model / Planning Poker
+* Google Sheets
 
 ***
