@@ -5,6 +5,7 @@
 * [Meetings](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Meetings)
 * [Organizational Documents](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Organizational-Documents)
 * [Organizational Tools](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Organizational-Tools)
+* [How to Deploy](https://github.com/ADOPSE-Team/M-TV-Info/wiki/How-to-Deploy)
 ### Software
 * [Dev Tools](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Dev-Tools)
 * [Front-End(Angular)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Front-End(Angular))
