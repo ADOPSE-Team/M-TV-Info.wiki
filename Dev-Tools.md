@@ -10,7 +10,7 @@
 ### API Client
 * Postman
 ### Database
-* Mongo
+* MongoDB
 ### APIs
 * TMDb
 *
