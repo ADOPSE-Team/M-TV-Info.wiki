@@ -1,6 +1,6 @@
 ## Table of Content
 
-### Team
+### Guides & Processes
 * [Roles](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Roles)
 * [Meetings](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Meetings)
 * [Organizational Documents](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Organizational-Documents)
