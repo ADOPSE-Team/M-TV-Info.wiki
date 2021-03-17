@@ -10,7 +10,7 @@
 * [Interface](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Interface)
 * [Back-End](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Back-End)
 * [Database](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Database)
-* [Tests](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Tests)
+* [Testing](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Testing)
 ### Research
 * [Similar Projects](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Similar-Projects)
 * [Research TMDB API](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Research-TMDB-API)
