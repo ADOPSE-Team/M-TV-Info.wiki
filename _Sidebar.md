@@ -7,9 +7,9 @@
 * [Organizational Tools](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Organizational-Tools)
 ### Software
 * [Dev Tools](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Dev-Tools)
-* [Interface(Angular)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Interface)
+* [Interface(Angular)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Interface(Angular))
 * [Back-End](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Back-End)
-* [Database(MongoDB)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Database)
+* [Database(MongoDB)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Database(MongoDB))
 * [Testing](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Testing)
 ### Research
 * [Similar Projects](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Similar-Projects)
