@@ -5,7 +5,8 @@ Install
 * Install Node.js (Latest Version: 15.11.0) || Versions that npm version is: ^6.11.0 || ^7.5.6
 * Install Angular 
 
-API folder is .NET Core API Project </br>
+API folder is .NET Core API Project
+
 client folder is Angular 11 Project
 
 1. Fork/Clone
