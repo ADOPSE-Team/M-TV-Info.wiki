@@ -32,8 +32,6 @@ What is?
 - WP6
 - WP7
 - WP8
-- WP9
-- WP10
 
 ***
 
