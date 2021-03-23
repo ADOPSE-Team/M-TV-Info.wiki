@@ -3,7 +3,37 @@
 ### Google Doc
 * 
 ### Google Sheets
-* https://docs.google.com/spreadsheets/d/1vg7T3jVB7O60hwmlYTriFh1vkPiSeyBoK4k4Pz-pzlI/edit?usp=sharing
+- Functions Requirements
+   - https://docs.google.com/spreadsheets/d/1vg7T3jVB7O60hwmlYTriFh1vkPiSeyBoK4k4Pz-pzlI/edit?usp=sharing
+-
+
+### Work Packages
+What is? 
+
+</br>
+
+Ένα πακέτο εργασίας είναι μια ομάδα σχετικών εργασιών μέσα σε ένα έργο. Επειδή μοιάζουν με τα ίδια τα έργα, συχνά θεωρούνται υποέργα σε ένα μεγαλύτερο έργο. 
+
+</br>
+
+Τα πακέτα εργασίας είναι η μικρότερη μονάδα εργασίας στην οποία μπορεί να αναλυθεί ένα έργο κατά τη δημιουργία της Δομής Ανάλυσης Εργασίας.
+
+</br>
+
+Για να διατηρηθεί αποτελεσματικός ο έλεγχος του έργου, ένα μέλος της ομάδας ή μία ομάδα της ομάδας του έργου είναι υπεύθυνο για κάθε πακέτο εργασίας 
+
+</br> 
+
+- WP1
+- WP2
+- WP3
+- WP4
+- WP5
+- WP6
+- WP7
+- WP8
+- WP9
+- WP10
 
 ***
 
