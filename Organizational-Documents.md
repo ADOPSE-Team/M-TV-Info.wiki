@@ -1,9 +1,10 @@
 ***
 
 ### Google Doc
-* 
+- Functions Requirements (Τα 8 FR από την πλευρά του χρήστη ως λειτουργίες)
+   - https://docs.google.com/document/d/1F2eM3dBLGoS3P9DKINC-0rucHxk2l-koFqE0qXnnu3A/edit?usp=sharing
 ### Google Sheets
-- Functions Requirements
+- Functions Requirements (Αναλυτικά δομημένα τα FR σε κομμάτια όσο άφορα όλο το Project(Back-End,Frond-End,Database κλπ.) και η όλη οργάνωση)
    - https://docs.google.com/spreadsheets/d/1vg7T3jVB7O60hwmlYTriFh1vkPiSeyBoK4k4Pz-pzlI/edit?usp=sharing
 -
 
