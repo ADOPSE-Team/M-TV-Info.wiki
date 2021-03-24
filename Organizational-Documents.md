@@ -25,13 +25,29 @@ What is?
 </br> 
 
 - WP01
+  - General Management And Wiki
+  - Καρανικόλας Γιώργος
 - WP02
+  - Presentation
+  - Καρανικόλας Γιώργος
 - WP03
+  - Database Management
+  - Κιντζονίδης Γιώργος
 - WP04
+  - API Management
+  - Λάμαΐ Κριστέλ
 - WP05
+  - Authentication
+  - Τζήκας Δημήτρης
 - WP06
+  - User Interfaces Dev
+  - Τσιλίκας Ιωάννης
 - WP07
+  - Graphic Design
+  - Τσιλίκας Ιωάννης
 - WP08
+  - Testing
+  - Τζήκας Δημήτρης
 
 ***
 
