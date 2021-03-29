@@ -4,7 +4,7 @@
 - Functions Requirements (Τα 8 FR από την πλευρά του χρήστη ως λειτουργίες)
    - https://docs.google.com/document/d/1F2eM3dBLGoS3P9DKINC-0rucHxk2l-koFqE0qXnnu3A/edit?usp=sharing
 ### Google Sheets
-- 
+- Coming Soon! 
    - Functions Requirements (Αναλυτικά δομημένα τα FR σε κομμάτια όσο άφορα όλο το Project(Back-End,Frond-End,Database κλπ.) (First Page) 
    - Database Schema (Second Page)
    - ER Diagram (Third Page)
