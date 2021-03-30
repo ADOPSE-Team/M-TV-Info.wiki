@@ -21,7 +21,10 @@
 * Αποφασιστήκαν τα ενδεικτικά Functions Requirements και μοιράστηκαν για να αναλυθούν σε κομμάτια όσο άφορα το κάθε κομμάτι του project.
 
 ### 30/03/2021
-* 
+* Οριστικοποιήσαμε τα Functions Requirements.
+* Οριστικοποιήσαμε το Database Schema.
+* Οριστικοποιήσαμε το Entity Relationship Diagram.
+* Ξεκινήσαμε την δουλειά στο Trello.
 
 ### 
 
