@@ -7,7 +7,7 @@
 - Coming Soon! 
    - Functions Requirements (Αναλυτικά δομημένα τα FR σε κομμάτια όσο άφορα όλο το Project(Back-End,Frond-End,Database κλπ.) (First Page) 
    - Database Schema (Second Page)
-   - ER Diagram (Third Page)
+   - Entity Relationship Diagram (Third Page)
 
 ### Work Packages
 What is? 
