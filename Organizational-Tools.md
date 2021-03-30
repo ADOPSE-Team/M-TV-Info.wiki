@@ -11,6 +11,7 @@
 ### Components / Product Backlog / Conceptual model / Planning Poker
 * Google Sheets
 ### ER Diagram
-* [Creately](https://www.creately.com) (Προσωρινα)
+* [Visual Paradigm](https://online.visual-paradigm.com)
+* 
 
 ***
