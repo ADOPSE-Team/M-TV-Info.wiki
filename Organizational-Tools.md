@@ -12,6 +12,5 @@
 * Google Sheets
 ### ER Diagram
 * [Visual Paradigm](https://online.visual-paradigm.com)
-* 
 
 ***
