@@ -19,4 +19,5 @@
 * [Entity Relationship Diagram](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Entity-Relationship-Diagram)
 * [Similar Projects](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Similar-Projects)
 * [Research TMDB API](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Research-TMDB-API)
+* [Search System](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Search-System)
 * 
