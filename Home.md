@@ -15,6 +15,7 @@
 * [Database(MongoDB)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Database(MongoDB))
 * [Testing](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Testing)
 ### Research
+* [Entity Relationship Diagram](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Entity-Relationship-Diagram)
 * [Similar Projects](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Similar-Projects)
 * [Research TMDB API](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Research-TMDB-API)
 * 
