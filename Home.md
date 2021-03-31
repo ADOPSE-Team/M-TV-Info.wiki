@@ -18,6 +18,6 @@
 * [Functions Requirements](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Functions-Requirements)
 * [Entity Relationship Diagram](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Entity-Relationship-Diagram)
 * [Similar Projects](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Similar-Projects)
-* [Research TMDB API](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Research-TMDB-API)
+* [TMDB API](https://github.com/ADOPSE-Team/M-TV-Info/wiki/TMDB-API)
 * [Search System](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Search-System)
 * 
