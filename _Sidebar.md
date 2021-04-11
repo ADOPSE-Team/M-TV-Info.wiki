@@ -8,9 +8,9 @@
 * [In order to run](https://github.com/ADOPSE-Team/M-TV-Info/wiki/In-order-to-run)
 ### Software
 * [Dev Tools](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Dev-Tools)
-* [Front-End(Angular)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Front-End(Angular))
+* [Front-End](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Front-End)
 * [Back-End](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Back-End)
-* [Database(MongoDB)](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Database(MongoDB))
+* [Database](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Database)
 * [Testing](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Testing)
 ### Research
 * [Functions Requirements](https://github.com/ADOPSE-Team/M-TV-Info/wiki/Functions-Requirements)
