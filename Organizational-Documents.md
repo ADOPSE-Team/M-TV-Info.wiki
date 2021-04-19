@@ -7,10 +7,6 @@
    - Database Schema (Third Page)
    - Entity Relationship Diagram (Fourth Page)
 
-### Google Doc
-- Functions Requirements (Τα 8 FR από την πλευρά του χρήστη ως λειτουργίες)
-   - https://docs.google.com/document/d/1F2eM3dBLGoS3P9DKINC-0rucHxk2l-koFqE0qXnnu3A/edit?usp=sharing
-
 ### Work Packages
 What is? 
 
