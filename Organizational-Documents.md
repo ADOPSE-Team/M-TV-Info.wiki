@@ -3,8 +3,9 @@
 ### Google Sheets
 - https://docs.google.com/spreadsheets/d/1vg7T3jVB7O60hwmlYTriFh1vkPiSeyBoK4k4Pz-pzlI/edit?usp=sharing
    - Functions Requirements (Αναλυτικά δομημένα τα FR σε κομμάτια όσο άφορα όλο το Project(Back-End,Frond-End,Database κλπ.) (First Page) 
-   - Database Schema (Second Page)
-   - Entity Relationship Diagram (Third Page)
+   - Effort summary (Second Page)
+   - Database Schema (Third Page)
+   - Entity Relationship Diagram (Fourth Page)
 
 ### Google Doc
 - Functions Requirements (Τα 8 FR από την πλευρά του χρήστη ως λειτουργίες)
