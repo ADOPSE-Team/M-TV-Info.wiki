@@ -3,14 +3,14 @@
 ### Type Project
 * ASP.NET Core
 ### Front-End Framework
-* Angular
+* Bootstrap + Razor
 ### IDEs
 * Visual Studio 2019
 * Visual Studio Code
 ### API Client
 * Postman
 ### Database
-* MongoDB
+* SQL
 ### APIs
 * TMDb
 *
