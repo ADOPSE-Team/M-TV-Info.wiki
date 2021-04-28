@@ -1,20 +1,21 @@
 ***
 ### Mockups (https://www.figma.com)
-##### Login Page
+### Login Page
+![](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/Mockups/login.png)
+![](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/Mockups/login_error.png)
+### Register Page
+![](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/Mockups/register.png)
+### Profile Page
+![](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/Mockups/profile.png)
+### Home Page
+![](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/Mockups/home.jpg)
+### Media Item Page
+![](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/Mockups/media_view.jpg)
+### My Favourite Page
 
-##### Register Page
+### My Rating Page
 
-##### Profile Page
-
-##### Home Page
-
-##### Media Item Page
-
-##### My Favourite Page
-
-##### My Rating Page
-
-##### My Watchlist Page
+### My Watchlist Page
 
 ##### Search Page
 
