@@ -3,7 +3,7 @@
 ### Type Project
 * ASP.NET Core
 ### Front-End Framework
-* Bootstrap + Razor
+* Bootstrap + Razor Pages
 ### IDEs
 * Visual Studio 2019
 * Visual Studio Code
