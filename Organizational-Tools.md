@@ -3,7 +3,7 @@
 ### Version Control:
 * Git + [Github](https://github.com/ADOPSE-Team/M-TV-Info)
 ### Manage Tasks:
-* [Trello](https://trello.com/b/JisAgaUR/m-tv-info)
+* [Trello](https://trello.com/b/JisAgaUR/m-tv-info) + Google Sheets
 ### Messaging Application:
 * Discord
 ### Meeting Notes:
