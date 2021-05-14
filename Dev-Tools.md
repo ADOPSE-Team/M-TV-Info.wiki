@@ -10,7 +10,10 @@
 ### API Client
 * Postman
 ### Database
-* SQL
+* Entity Framework
+* Use
+  * SQL Server
+  * SQLite
 ### APIs
 * TMDb
 *
