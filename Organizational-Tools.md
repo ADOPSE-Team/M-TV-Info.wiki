@@ -14,5 +14,7 @@
 * [Visual Paradigm](https://online.visual-paradigm.com)
 ### Mockups
 * [Figma](https://www.figma.com)
+### Presentation
+* [Canva](https://www.canva.com)
 
 ***
