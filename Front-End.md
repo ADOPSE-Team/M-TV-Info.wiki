@@ -1,4 +1,19 @@
 ***
+
+### Used:
+* Bootstrap
+* Razor Pages
+* CSS
+
+### Pages:
+* Auth Pages
+* Home
+* Favourites
+* Wathlists
+* Ratings
+* Movie(Media)
+* SearchResults
+
 ### Mockups (https://www.figma.com)
 ### Login Page
 ![](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/Mockups/login.png)
