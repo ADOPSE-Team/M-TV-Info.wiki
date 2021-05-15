@@ -4,6 +4,7 @@
 * ASP.NET Core
 * C#
 * Ajax
+* JQuery
 * Json
 
 ### Controlers:
