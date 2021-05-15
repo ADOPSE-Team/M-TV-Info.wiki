@@ -7,6 +7,9 @@
    - Database Schema (Third Page)
    - Entity Relationship Diagram (Fourth Page)
 
+### Presentation
+- [M/TV Info](https://github.com/ADOPSE-Team/M-TV-Info/blob/main/MTV%20Info.pdf)
+
 ### Work Packages
 What is? 
 
